@@ -1,5 +1,5 @@
 {
   "name": "ReminDO - Call Reminder",
-  "description": "Creates local reminder calls and user-requested weather briefings for a manually selected city. Weather data is fetched online and spoken aloud when the reminder call is answered.",
-  "requestFramePermissions": ["camera"]
+  "description": "Creates scheduled voice reminders, to-do lists, automations, Dropbuy price tracking, and local weather briefings spoken aloud via Android Text-to-Speech.",
+  "requestFramePermissions": []
 }
